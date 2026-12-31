@@ -1,0 +1,14 @@
+{
+  "name": "luckproof",
+  "description": "Know which AI wins are real and which are luck.",
+  "owner": {
+    "name": "Luckproof"
+  },
+  "plugins": [
+    {
+      "name": "luckproof",
+      "source": "./",
+      "description": "Remembers every AI experiment and tests each claimed win before you ship it."
+    }
+  ]
+}
