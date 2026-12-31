@@ -15,7 +15,7 @@ Luckproof is the Claude plugin that tells you which AI improvements are real, be
 1. In Claude Code, run this. You need Python 3.9 or later.
 
    ```
-   /plugin install luckproof --marketplace YOUR-GITHUB-USERNAME/luckproof
+   /plugin install luckproof --marketplace dan4o9lex/luckproof
    ```
 
 2. Paste in a result:
