@@ -12,4 +12,4 @@ Last updated: December 31, 2026
 
 If this policy changes, the new version will be posted on this page.
 
-Questions? Open an issue at https://github.com/dan4o9lex/luckproof/issues. Issues are public, so don't include private information.
+Questions? Open an issue on the Luckproof project page, which is linked in the README. Issues are public, so don't include private information.
