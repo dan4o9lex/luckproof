@@ -1,0 +1,11 @@
+{
+  "name": "luckproof-lite",
+  "version": "1.0.0",
+  "description": "Improves your prompts, then helps you check if they are really better or just lucky.",
+  "author": {
+    "name": "dan4o9lex"
+  },
+  "homepage": "https://github.com/dan4o9lex/luckproof",
+  "license": "MIT",
+  "keywords": ["prompt-engineering", "evals", "statistics", "experiments"]
+}
