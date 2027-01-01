@@ -4,6 +4,8 @@
 
 Luckproof is the Claude plugin that tells you which AI improvements are real, before you ship them. It is free, open source and runs on your computer.
 
+**Want the easy version?** [Add Luckproof Lite to Claude](https://claude.ai/customize/plugins/id/63e74b4c-0e75-4a9b-93fb-0533dfc08d63%40anthropic-plugin-directory?via=directory). It improves prompts and checks results, with nothing to set up.
+
 ## Why use it
 
 - **Get better prompts, with proof.** Claude rewrites your prompt, then can test it against the old one.
