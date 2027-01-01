@@ -6,6 +6,7 @@ Luckproof is the Claude plugin that tells you which AI improvements are real, be
 
 ## Why use it
 
+- **Get better prompts, with proof.** Claude rewrites your prompt, then can test it against the old one.
 - **Stop shipping luck.** Try enough prompts or settings and one will look better by chance. The check allows for that.
 - **Stop going in circles.** Claude looks up what was already tried before starting something new.
 - **See hidden overlap.** Find test examples that were copied into your training data.
@@ -26,8 +27,9 @@ Luckproof is the Claude plugin that tells you which AI improvements are real, be
 
    > Not shown. The gain is 3 points, but the range runs from 4 points worse to 10 points better.
 
-## Three things to try
+## Things to try
 
+- "Make this prompt more effective, then prove it's better."
 - "Have we already tried a lower learning rate on this?"
 - "Log these five runs, then tell me if the new version is better. I tried eight versions."
 - "Is any of `test.jsonl` in `train.jsonl`? The text is in the `prompt` field."
@@ -36,6 +38,7 @@ Luckproof is the Claude plugin that tells you which AI improvements are real, be
 
 | Part | What it does for you |
 |---|---|
+| `improve-prompt` skill | Finds why a prompt fails, rewrites it and tests the new version |
 | `plan-experiment` skill | Checks past runs, then sets up a fair test |
 | `check-result` skill | Reviews a claimed win and gives a plain verdict |
 | `log_run`, `search_runs`, `void_run` | Keep and search your experiment history |
@@ -48,7 +51,7 @@ Luckproof is the Claude plugin that tells you which AI improvements are real, be
 |---|---|
 | Claude Code | Everything |
 | Cowork, running on your computer | Everything |
-| Regular Claude chat | The two skills only, with no history or built-in check |
+| Regular Claude chat | Prompt rewriting and guidance only, with no history or built-in check |
 
 ## Light on tokens
 
@@ -60,6 +63,7 @@ In our sample workflow, version 0.3.0 used about 70% less text than 0.2.0. Your 
 
 ## Good to know
 
+- A rewritten prompt is a good guess until you test it. Testing uses extra AI calls, and Claude asks first.
 - It judges the numbers it is given. It can't tell whether a score was measured honestly.
 - It is cautious, so it can miss small real gains.
 - Leakage checks find copied text, not paraphrases.

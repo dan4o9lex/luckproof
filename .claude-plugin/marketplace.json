@@ -8,7 +8,7 @@
     {
       "name": "luckproof",
       "source": "./",
-      "description": "Remembers every AI experiment and tests each claimed win before you ship it."
+      "description": "Writes better prompts, remembers every AI experiment and tests each claimed win before you ship it."
     }
   ]
 }

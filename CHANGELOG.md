@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0
+
+- New: `improve-prompt` writes more effective prompts, then tests whether they really work better.
+
 ## 0.4.0
 
 - New name: Luckproof, formerly Result Skeptic. History saved under the old name still works.

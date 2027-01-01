@@ -10,7 +10,7 @@ import leakage  # noqa: E402
 import store  # noqa: E402
 import validate  # noqa: E402
 
-VERSION = "0.4.0"
+VERSION = "0.5.0"
 VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 NAME = {"type": "string", "maxLength": 200}
 TEXT = {"type": "string", "maxLength": 5000}

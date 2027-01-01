@@ -1,13 +1,14 @@
 {
   "name": "luckproof",
-  "version": "0.4.0",
-  "description": "Know which AI wins are real and which are luck. Remembers every experiment and tests each claimed win before you ship it.",
+  "version": "0.5.0",
+  "description": "Write better prompts and know which AI wins are real. Improves your prompts, remembers every experiment and tests each claimed win before you ship it.",
   "keywords": [
     "machine-learning",
     "evals",
     "experiments",
     "statistics",
-    "reproducibility"
+    "reproducibility",
+    "prompt-engineering"
   ],
   "license": "MIT"
 }
