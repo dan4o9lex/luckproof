@@ -36,3 +36,5 @@ If Claude doesn't use the plugin, mention it by name: "Use Luckproof to check th
 Questions or problems? [Open an issue](https://github.com/dan4o9lex/luckproof/issues).
 
 Luckproof Lite is an independent plugin, not made by Anthropic. License: MIT.
+
+[Privacy](https://github.com/dan4o9lex/luckproof/blob/main/luckproof-lite/PRIVACY.md)
